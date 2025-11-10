@@ -1,0 +1,34 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "baseBuilder": {
+    "ownerAddress": ""
+  },
+  "miniapp": {
+    "version": "1",
+    "name": "Farcaster Web3 Jobs Center",
+    "homeUrl": "https://farcasterjobs.vercel.app",
+    "iconUrl": "https://farcasterjobs.vercel.app/icon.png",
+    "splashImageUrl": "https://farcasterjobs.vercel.app/splash.png",
+    "splashBackgroundColor": "#0A0A0A",
+    "primaryCategory": "developer-tools",
+    "tags": ["jobs", "web3", "blockchain", "career", "crypto"],
+    "subtitle": "Powered by Farcaster",
+    "description": "Curated Farcaster-friendly Web3 job opportunities from leading teams worldwide.",
+    "tagline": "Your next Farcaster-aligned gig starts here",
+    "heroImageUrl": "https://farcasterjobs.vercel.app/hero.png",
+    "screenshotUrls": [
+      "https://farcasterjobs.vercel.app/screenshot1.png",
+      "https://farcasterjobs.vercel.app/screenshot2.png",
+      "https://farcasterjobs.vercel.app/screenshot3.png"
+    ],
+    "ogTitle": "Farcaster Web3 Jobs Center",
+    "ogDescription": "Curated Farcaster-friendly Web3, blockchain, and crypto job opportunities.",
+    "ogImageUrl": "https://farcasterjobs.vercel.app/og-image.png",
+    "noindex": false
+  }
+}
+
